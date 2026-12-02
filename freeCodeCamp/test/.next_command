@@ -229,3 +229,6 @@ find -name "*.jpg"
 find -name images
 mv hearder.png client/assets/images/
 mv header.png client/assets/images/
+find header.png
+find
+find -name header.png
