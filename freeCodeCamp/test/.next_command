@@ -209,3 +209,11 @@ mv images assets
 mkdir images
 cd images/
 touch background.jpg
+cd ../..
+ls --color=auto
+cd ..
+cd client/
+cd images
+cd assets/
+cd images/
+cd ../../..
