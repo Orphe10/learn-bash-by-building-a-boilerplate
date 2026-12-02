@@ -102,3 +102,4 @@ ls --color=auto
 more LICENSE-MIT
 clearb
 clear
+ls --color=auto
