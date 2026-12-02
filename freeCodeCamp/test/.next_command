@@ -227,3 +227,5 @@ find
 find images/
 find -name "*.jpg"
 find -name images
+mv hearder.png client/assets/images/
+mv header.png client/assets/images/
