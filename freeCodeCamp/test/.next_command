@@ -145,3 +145,10 @@ touch CodeAlly.svg
 touch CodeRoad.svg
 touch freeCodeCamp.svg
 ls --color=auto
+mkdir website/images
+cd ..
+cd website/
+ls --color=auto
+pwd
+cd CodeRoad.svg
+mkdir images
