@@ -131,3 +131,5 @@ ls --color=auto --help
 ls --color=auto --a
 ls --color=auto --all website
 cd .
+touch website/background.jpg
+touch background.jpg
