@@ -103,3 +103,4 @@ more LICENSE-MIT
 clearb
 clear
 ls --color=auto
+cd src/
