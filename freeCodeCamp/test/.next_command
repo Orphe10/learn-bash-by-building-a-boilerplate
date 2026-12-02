@@ -152,3 +152,4 @@ ls --color=auto
 pwd
 cd CodeRoad.svg
 mkdir images
+ls --color=auto
