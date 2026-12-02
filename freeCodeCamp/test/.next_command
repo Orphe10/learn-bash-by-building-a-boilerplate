@@ -112,3 +112,5 @@ cd ..
 cd ../..
 ls --color=auto
 clear
+mkdir wedsite
+mkdir website
