@@ -205,3 +205,5 @@ cd client/
 ls --color=auto
 mkdir assets
 cd assets/
+mv images assets
+mkdir images
