@@ -246,3 +246,5 @@ find -nzme assets
 find -name assets
 mkdir client/assets/icons
 mv CodeAlly.svg client/assets/icons/
+ls --color=auto
+find
