@@ -114,3 +114,4 @@ ls --color=auto
 clear
 mkdir wedsite
 mkdir website
+ls --color=auto
