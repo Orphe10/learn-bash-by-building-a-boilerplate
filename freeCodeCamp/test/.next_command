@@ -240,3 +240,5 @@ rmdir images
 find
 rm images/background.jpg
 rmdir images
+find
+ls --color=auto
