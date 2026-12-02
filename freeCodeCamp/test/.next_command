@@ -165,3 +165,4 @@ cp headder.png images
 cp header.png images
 ls --color=auto
 cp footer.jpeg images
+cd images
